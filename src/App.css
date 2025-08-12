@@ -27,6 +27,19 @@
 .App-link {
   color: #61dafb;
 }
+.home-hero {
+  background: linear-gradient(135deg, #0099f7 0%, #f11712 100%);
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.car-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
 
 @keyframes App-logo-spin {
   from {

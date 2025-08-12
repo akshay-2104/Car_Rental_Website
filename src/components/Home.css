@@ -1,0 +1,96 @@
+/* Background & Base Styling */
+body {
+  background-color: #f0f4f8;
+  color: #212529;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Video background container */
+.video-background-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -2;
+  opacity: 0.5;
+}
+
+.video-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.2); /* Darker overlay for contrast */
+  z-index: -1;
+}
+
+.overlay-content {
+  position: relative;
+  z-index: 2; /* Ensure text content is on top */
+  padding-top: 60px;
+}
+
+/* Fix navbar stacking if needed */
+.navbar {
+  position: relative;
+  z-index: 3;
+}
+
+/* Headings */
+h2, h3, h4 {
+  color: #212529;
+  font-weight: 600;
+}
+
+/* Paragraphs and List Items */
+p, li {
+  color: #343a40;
+  font-size: 1.05rem;
+}
+
+/* Why Choose Us List */
+.why-choose-us-list {
+  padding-left: 1.5rem;
+  list-style: none;
+}
+
+.why-choose-us-list li {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+/* Lists */
+ul {
+  padding-left: 1.5rem;
+}
+
+/* Card Styling */
+.car-card {
+  transition: transform 0.3s ease;
+  border: 1px solid #dee2e6;
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+.car-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-weight: 600;
+  color: #212529;
+}
